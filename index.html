@@ -2,10 +2,71 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <title>La mia pagina web</title>
+  <title>Punto T</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 44px;
+    }
+    p {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+    .container {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .card {
+      background: #111827;
+      border-radius: 16px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
-  <h1>La mia prima pagina web 🎉</h1>
-  <p>Questa pagina è online ed è totalmente gratuita.</p>
+
+  <header>
+    <h1>Punto T</h1>
+    <p>Sito gratuito online su GitHub Pages</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Benvenuto</h2>
+      <p>Qui puoi aggiungere testo, immagini e creare un sito completo.</p>
+      <a class="btn" href="#info">Vai alle info</a>
+    </div>
+
+    <div id="info" class="card">
+      <h2>Sezione info</h2>
+      <p>Puoi inserire ciò che vuoi: portfolio, progetto, blog, ecc.</p>
+    </div>
+  </div>
+
 </body>
 </html>
